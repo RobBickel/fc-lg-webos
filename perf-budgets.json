@@ -1,0 +1,8 @@
+{
+  "_note": "Baselines are measured, never invented. CI fails on > 10% regression. Device numbers (TTFF, memory, fps on a real LG TV) get added once we have hardware.",
+  "bundle": {
+    "jsBytes": { "baseline": 928350, "measuredOn": "2026-11-09", "source": "vite build, shaka-player 4.16.54 full build" },
+    "jsGzipBytes": { "baseline": 299020, "measuredOn": "2026-11-09" }
+  },
+  "tolerance": 0.10
+}

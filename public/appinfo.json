@@ -1,0 +1,12 @@
+{
+  "id": "com.firechannel.webos",
+  "version": "0.1.0",
+  "vendor": "fire_channel",
+  "type": "web",
+  "main": "index.html",
+  "title": "fire_channel",
+  "icon": "icon.png",
+  "largeIcon": "largeIcon.png",
+  "resolution": "1920x1080",
+  "disableBackHistoryAPI": true
+}

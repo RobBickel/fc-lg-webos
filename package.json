@@ -1,0 +1,35 @@
+{
+  "name": "fc-lg-webos",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 5173",
+    "build": "tsc --noEmit && vite build",
+    "lint": "tsc --noEmit",
+    "test": "vitest run --reporter=default --reporter=junit --outputFile.junit=reports/junit.xml",
+    "e2e": "playwright test",
+    "fixture:stream": "sh node_modules/@fire-channel/contracts/fixtures/streams/make-hls-fixture.sh",
+    "perf:budget": "node scripts/check-budgets.mjs"
+  },
+  "dependencies": {
+    "@fire-channel/contracts": "file:../fc-contracts",
+    "@fire-channel/web-core": "file:../fc-web-core",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "shaka-player": "4.16.54"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.56.1",
+    "@testing-library/jest-dom": "6.6.3",
+    "@testing-library/react": "16.3.0",
+    "@testing-library/user-event": "14.5.2",
+    "@types/react": "18.3.31",
+    "@types/react-dom": "18.3.7",
+    "@vitejs/plugin-react": "4.7.0",
+    "jsdom": "25.0.1",
+    "typescript": "5.6.3",
+    "vite": "5.4.21",
+    "vitest": "2.1.8"
+  }
+}
